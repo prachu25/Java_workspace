@@ -1,0 +1,10 @@
+
+This file is created only for learning purposes.
+
+We are using it to understand how .dockerignore excludes log 
+files during Docker image building.
+
+Application started successfully.
+User logged in.
+Database connection established.
+Error: Connection failed.

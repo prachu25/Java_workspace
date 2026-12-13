@@ -1,0 +1,6 @@
+
+# ignore the secret file
+secret.txt
+
+# ignore all files with the .log extension.
+*.log    

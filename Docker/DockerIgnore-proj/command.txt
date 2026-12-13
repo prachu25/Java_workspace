@@ -1,0 +1,21 @@
+Docker Ignore - Commands
+
+1. Build Docker image
+
+   docker build -t ignore-img .
+
+2. Run Container
+
+    docker run --rm ignore-img
+
+3. check files inside the Container
+
+    docker run --rm ignore-img ls -la /app
+
+4. Rebuild image after modifying .dockerignore
+
+    docker build --no-cache -t ignore-img .
+
+5. Verif exculde files again
+
+    docker run --rm ignore-img ls -la /app
