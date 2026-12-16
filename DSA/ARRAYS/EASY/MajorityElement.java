@@ -9,6 +9,7 @@ public class MajorityElement {
     }
 
     public static int findMajorityEle(int[] arr) {
+
         int n = arr.length;
 
         for (int i = 0; i < arr.length; i++) {

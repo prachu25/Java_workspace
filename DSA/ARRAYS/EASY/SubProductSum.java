@@ -1,3 +1,5 @@
+package EASY;
+
 public class SubProductSum {
     public static void main(String[] args) {
         int ans = subtractProductAndSum(4421);

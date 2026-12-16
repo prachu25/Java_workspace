@@ -1,3 +1,5 @@
+package EASY;
+
 public class ThirdMaximum {
 
     public int thirdMax(int[] arr) {

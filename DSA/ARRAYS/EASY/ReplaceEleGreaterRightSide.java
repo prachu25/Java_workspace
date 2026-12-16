@@ -1,3 +1,5 @@
+package EASY;
+
 import java.util.Arrays;
 
 public class ReplaceEleGreaterRightSide {

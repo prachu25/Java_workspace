@@ -1,3 +1,5 @@
+package EASY;
+
 public class EvenDigits {
     public static void main(String[] args) {
         int[] arr = { 12, 349, 2, 6, 2345 };
